@@ -1,0 +1,171 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background: peachpuff;
+    display: flex;
+    justify-content:center;
+    min-height: 100vh;
+    padding: 1rem;
+    font-family: sans-serif;
+    border-width: 10px;
+    /*padding-top: 260px;*/
+}
+
+.container{
+    background-color:white;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px black;
+    width: 100%;
+    max-width: 600px;
+    height: 100%;
+    position:relative;
+    overflow: hidden;
+
+}
+
+.screen{
+    display: none;
+    padding: 2rem;
+    text-align: center;
+}
+
+.screen.active{
+    display:block;
+}
+
+/* START SCREEN */
+
+#start-screen{
+    color: antiquewhite;
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+}
+
+
+#start-screen h1{
+    color: orange;
+    margin-bottom: 20px;
+    font-size: 5.5rem;
+}
+
+
+#start-screen p {
+    color: grey;
+    margin-bottom:30px;
+    font-size: 2.5rem;
+}
+
+
+.quiz-header{
+    margin-bottom: 2rem;
+}
+
+#question-text{
+    color:black;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    line-height:1.4;
+
+}
+
+.quiz-info{
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    margin-bottom:10px;
+}
+
+.answer-container{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    margin-bottom: 25px;
+}
+
+.answer-btn{
+    background-color: aliceblue;
+    color:seagreen;
+    border: 2px;
+    border-radius: 10px ;
+    padding: 1rem;
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.3s ease;
+
+}
+
+.answer-btn:hover{
+    background-color: pink;
+    border-color: blue;
+
+}
+
+
+.answer-btn.correct{
+    background-color: palegreen;
+    border-color: aquamarine;
+    color:beige;
+}
+
+.progress-bar{
+    height: 10px;
+    background-color: black;
+    border-radius: 5px;
+    overflow:hidden;
+    margin-top: 20px;
+
+}
+
+.progress{
+    height:100%;
+    background-color:burlywood;
+    width: 0%;
+    transition: width 0.3s ease;
+
+}
+
+/* rssult screen */
+#result-screen h1 {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.result-info {
+    background-color: bisque;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.result-info p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+#result-message{
+    font-size: 1rem;
+    font-weight: 600;
+    color: orange;
+}
+
+button{
+    background-color: burlywood;
+    color:antiquewhite;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d45b28;
+
+}
